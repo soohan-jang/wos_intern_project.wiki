@@ -36,7 +36,7 @@
 ## 6. 설계도
 
 
-## 7. 이슈내용
-
+## 7. 이슈 내용
+[Issues](https://github.com/soohan-jang/wos_intern_project/issues)
 
 ## 8. 참고문헌
