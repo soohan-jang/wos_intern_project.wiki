@@ -9,8 +9,16 @@
 ## 3. 일정산정
  * 프로젝트 설계 : iOS App 기초 설계, 2016. 07. 05.
  * 기능 설계 및 개발 : 2016. 07. 06 - 2016. 08. 20.
+  * QR Code Generator : 
+  * QR Code Reader(Camera) : 
+  * QR Code Reader(Image) : 
+  * 연락처 Data Save : 
+  * Acceleration & Gyroscope Sensor Control : 
+  * Bluetooth Device Search & Connect : 
+  * Bluetooth Communicate : 
  * UI 설계 및 개발 : 2016. 08. 22 - 2016. 08. 26
  * 테스팅 : 2016. 08. 29 - 2016. 09. 02
+  * Unit Test
 
 ## 4. 상세기능
  * Accelator Sensor, Gyroscope를 활용하여 사용자의 액션을 인식하는 기능
