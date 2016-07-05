@@ -40,9 +40,9 @@
  * Bluetooth 4.0를 활용하므로 iPhone 4s 이상의 단말기에서 정상 동작한다.
 
 ## 8. 이슈내용
-[Issues](https://github.com/soohan-jang/wos_intern_project/issues)
+ * [Issues](https://github.com/soohan-jang/wos_intern_project/issues)
 
 ## 9. 참고문헌
-[Git 입문 도움 자료](https://backlogtool.com/git-guide/kr/intro/intro1_1.html)
-[iOS Core Bluetooth Practice](http://code.tutsplus.com/tutorials/ios-7-sdk-core-bluetooth-practical-lesson--mobile-20741)
-[QR Code Generate - Swift](http://www.appcoda.com/qr-code-generator-tutorial/)
+ * [Git 입문 도움 자료](https://backlogtool.com/git-guide/kr/intro/intro1_1.html)
+ * [iOS Core Bluetooth Practice](http://code.tutsplus.com/tutorials/ios-7-sdk-core-bluetooth-practical-lesson--mobile-20741)
+ * [QR Code Generate - Swift](http://www.appcoda.com/qr-code-generator-tutorial/)
