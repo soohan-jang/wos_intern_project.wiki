@@ -46,4 +46,5 @@
  * [Git 입문 도움 자료](https://backlogtool.com/git-guide/kr/intro/intro1_1.html)
  * [iOS Core Bluetooth Practice](http://code.tutsplus.com/tutorials/ios-7-sdk-core-bluetooth-practical-lesson--mobile-20741)
  * [Bluetooth 4.0 설명 자료](http://www.hardcopyworld.com/ngine/aduino/index.php/archives/1132)
+ * [How to bluetooth communication both way](http://stackoverflow.com/questions/19020782/iphone-corebluetooth-central-manager-send-data-to-peripheral)
  * [QR Code Generate - Swift](http://www.appcoda.com/qr-code-generator-tutorial/)
