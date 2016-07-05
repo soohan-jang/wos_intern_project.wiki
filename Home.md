@@ -43,3 +43,6 @@
 [Issues](https://github.com/soohan-jang/wos_intern_project/issues)
 
 ## 9. 참고문헌
+[Git 입문 도움 자료](https://backlogtool.com/git-guide/kr/intro/intro1_1.html)
+[iOS Core Bluetooth Practice](http://code.tutsplus.com/tutorials/ios-7-sdk-core-bluetooth-practical-lesson--mobile-20741)
+[QR Code Generate - Swift](http://www.appcoda.com/qr-code-generator-tutorial/)
