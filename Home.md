@@ -37,8 +37,8 @@
 ## 5. 기술검토
  * Accelator Sensor : Using Core Motion Framework
  * Gyroscope Sensor : Using Core Motion Framework
- * Bluetooth : Using Core Bluetooth Framework(Master - Slave, Oneway communication) or GameKit Framework
- * QR Code Reader : Using AVFoundation Framework (up to iOS7)
+ * Bluetooth : Using Core Bluetooth Framework or GameKit Framework
+ * QR Code Reader : Using AVFoundation Framework (up to iOS 7)
  * QR Code Generator : Using CIFliter
 
 ## 6. 설계도
