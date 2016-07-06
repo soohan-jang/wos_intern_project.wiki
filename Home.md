@@ -20,7 +20,9 @@
  * 테스팅 : 2016. 08. 29 - 2016. 09. 02
   * Unit Test
 
-## 4. 상세기능
+## 4. 시나리오
+
+## 5. 상세기능
  * Accelator Sensor, Gyroscope를 활용하여 사용자의 액션을 인식하는 기능
  * Bluetooth 통신기술을 활용한 연락처 데이터를 송신, 수신 기능
  * 카메라를 이용하여 QR Code의 연락처 데이터를 읽어들이는 기능
@@ -34,25 +36,25 @@
   * 자바 환경의 간단한 GPS Matching Server 개발 고려
   * Android Application
 
-## 5. 기술검토
+## 6. 기술검토
  * Accelator Sensor : Using Core Motion Framework
  * Gyroscope Sensor : Using Core Motion Framework
  * Bluetooth : Using Core Bluetooth Framework or GameKit Framework
  * QR Code Reader : Using AVFoundation Framework (up to iOS 7)
  * QR Code Generator : Using CIFliter
 
-## 6. 설계도
+## 7. 설계도
  * 2016. 07. 06. 현재 설계 진행 중.
 ![Architecture Image](https://github.com/soohan-jang/wos_intern_project/blob/master/intern_project_architecture.png)
 
-## 7. 제약사항
+## 8. 제약사항
  * 개발에 요구되는 AVFoundation Framework의 AVMetadataObjectTypeQRCode를 사용해야하므로, iOS7 이상의 버전에서 동작한다.
  * Bluetooth 4.0를 활용하므로 iPhone 4s 이상의 단말기에서 정상 동작한다. iPad는 3세대 이상부터 정상 동작한다.
 
-## 8. 이슈내용
+## 9. 이슈내용
  * [Issues](https://github.com/soohan-jang/wos_intern_project/issues)
 
-## 9. 참고문헌
+## 10. 참고문헌
  * [Git 입문 도움 자료](https://backlogtool.com/git-guide/kr/intro/intro1_1.html)
  * [iOS Core Bluetooth Practice](http://code.tutsplus.com/tutorials/ios-7-sdk-core-bluetooth-practical-lesson--mobile-20741)
   * [위의 내용 한글 번역본](http://samse.tistory.com/entry/iOS-7-SDK-Core-Bluetooth-%EC%8B%A4%EC%A0%84-%EC%97%B0%EC%8A%B5)
