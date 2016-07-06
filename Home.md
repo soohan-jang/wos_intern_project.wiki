@@ -42,6 +42,8 @@
  * QR Code Generator : Using CIFliter
 
 ## 6. 설계도
+ * 2016. 07. 06. 현재 설계 진행 중.
+
 
 ## 7. 제약사항
  * 개발에 요구되는 Framework(AVFoundation Framework)으로 인하여 iOS7 이상의 버전에서 동작한다.
