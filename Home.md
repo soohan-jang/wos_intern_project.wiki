@@ -59,4 +59,6 @@
  * [QR Code Generate - Swift](http://www.appcoda.com/qr-code-generator-tutorial)
  * [QR Code Reader - Swift](http://www.appcoda.com/qr-code-ios-programming-tutorial)
 
- * [UnitTest Guide](http://seorenn.blogspot.kr/2014/08/xcode-6-unit-test.html)
+ * Unit Test Guide & Reference
+  * [UnitTest Guide](http://seorenn.blogspot.kr/2014/08/xcode-6-unit-test.html)
+  * [UnitTest Guide2[(http://kyejusung.com/2015/08/xcode-xcode6-%EC%9C%A0%EB%8B%9B%ED%85%8C%EC%8A%A4%ED%8A%B8unit-test-%EA%B0%80%EC%9D%B4%EB%93%9C/)
