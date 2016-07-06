@@ -47,7 +47,7 @@
 
 ## 7. 제약사항
  * 개발에 요구되는 AVFoundation Framework의 AVMetadataObjectTypeQRCode를 사용해야하므로, iOS7 이상의 버전에서 동작한다.
- * Bluetooth 4.0를 활용하므로 iPhone 4s 이상의 단말기에서 정상 동작한다.
+ * Bluetooth 4.0를 활용하므로 iPhone 4s 이상의 단말기에서 정상 동작한다. iPad는 3세대 이상부터 정상 동작한다.
 
 ## 8. 이슈내용
  * [Issues](https://github.com/soohan-jang/wos_intern_project/issues)
