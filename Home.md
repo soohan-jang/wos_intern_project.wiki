@@ -58,3 +58,5 @@
  * [How to bluetooth communication both way](http://stackoverflow.com/questions/19020782/iphone-corebluetooth-central-manager-send-data-to-peripheral)
  * [QR Code Generate - Swift](http://www.appcoda.com/qr-code-generator-tutorial/)
  * [QR Code Reader - Swift](http://www.appcoda.com/qr-code-ios-programming-tutorial/)
+
+ * [UnitTest Guide](http://seorenn.blogspot.kr/2014/08/xcode-6-unit-test.html)
