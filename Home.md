@@ -46,7 +46,7 @@
 ![Architecture Image](https://github.com/soohan-jang/wos_intern_project/blob/master/intern_project_architecture.png)
 
 ## 7. 제약사항
- * 개발에 요구되는 Framework(AVFoundation Framework)으로 인하여 iOS7 이상의 버전에서 동작한다.
+ * 개발에 요구되는 Framework(AVFoundation Framework)의 AVMetadataObjectTypeQRCode를 사용해야하므로, iOS7 이상의 버전에서 동작한다.
  * Bluetooth 4.0를 활용하므로 iPhone 4s 이상의 단말기에서 정상 동작한다.
 
 ## 8. 이슈내용
